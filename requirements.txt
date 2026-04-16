@@ -1,0 +1,4 @@
+# Runtime dependencies are optional — the evaluator works offline with a
+# deterministic mock LLM if no API key is set.
+openai>=1.0.0
+python-dotenv>=1.0.0
